@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# 用户笔记不能提交到仓库
+data/
+annotations.json
